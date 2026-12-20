@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyway Paws Pet Relocation | Bringing pets to Cambodia</title>
+<meta name="description" content="Skyway Paws helps you import your dog or cat to Cambodia, from paperwork to customs clearance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Nunito', 'ui-rounded', 'system-ui', 'sans-serif'] },
+      colors: {
+        sky: { 50: '#EAF5FC', 100: '#C9E6F8', 300: '#9DD3F0', 500: '#6BB9E0' }, /* logo blue = 500 */
+        navy: { 700: '#2F3F85', 900: '#1F2A5C' }
+      }
+    }
+  }
+}
+</script>
+<style>
+  :root { --nav-h: 72px; }
+  html { scroll-padding-top: var(--nav-h); }
+  body { font-family: 'Nunito', ui-rounded, system-ui, sans-serif; }
+  /* small motion: plane drifting in the hero, nav link underline, accordion chevron */
+  @keyframes drift { 0%,100% { transform: translate(0,0) rotate(-4deg); } 50% { transform: translate(14px,-10px) rotate(2deg); } }
+  .plane { animation: drift 7s ease-in-out infinite; }
+  .navlink { background: linear-gradient(currentColor,currentColor) left bottom / 0 2px no-repeat; transition: background-size .25s; }
+  .navlink:hover, .navlink.active { background-size: 100% 2px; }
+  details > summary { list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+  .btn { transition: transform .15s ease, background-color .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  @media (prefers-reduced-motion: reduce) { .plane { animation: none; } .btn:hover { transform: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body class="bg-white text-navy-900 antialiased">
+
+<!-- NAV -->
+<header class="fixed inset-x-0 top-0 z-50 bg-white/95 backdrop-blur border-b border-sky-100">
+  <div class="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5">
+    <a href="#home" class="flex items-center gap-3 font-black text-navy-700 text-xl tracking-tight">
+      <span class="h-11 w-11 overflow-hidden rounded-xl bg-sky-500 block">
+        <img src="assets/logo.jpg" alt="" class="h-full w-full rounded-circle object-cover" style="transform: scale(1.3) translateY(-4%);">
+      </span>
+      Skyway Paws
+    </a>
+    <nav class="hidden md:flex items-center gap-8 font-bold text-navy-700" aria-label="Main">
+      <a href="#home" class="navlink pb-1">Home</a>
+      <a href="#about" class="navlink pb-1">About us</a>
+      <a href="#requirements" class="navlink pb-1">Entry requirements</a>
+      <a href="tel:+85511609110" class="btn rounded-full bg-navy-700 px-5 py-2.5 text-white hover:bg-navy-900">Call +855 11 609 110</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden rounded-lg p-2 text-navy-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden border-t border-sky-100 bg-white px-5 pb-5 pt-2 font-bold text-navy-700" aria-label="Mobile">
+    <a href="#home" class="block py-3">Home</a>
+    <a href="#about" class="block py-3">About us</a>
+    <a href="#requirements" class="block py-3">Entry requirements</a>
+    <a href="tel:+85511609110" class="mt-2 block rounded-full bg-navy-700 px-5 py-3 text-center text-white">Call +855 11 609 110</a>
+  </nav>
+</header>
+
+<main class="pt-[72px]">
+
+<!-- ============ HOME ============ -->
+<section id="home" class="relative overflow-hidden bg-sky-100">
+  <svg class="plane pointer-events-none absolute right-6 top-8 hidden w-40 text-white sm:block lg:right-[44%]" viewBox="0 0 160 60" fill="none" aria-hidden="true">
+    <path d="M2 54 C40 54 70 40 112 22" stroke="currentColor" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+    <path d="M150 8 l-26 6 -10 -6 -6 2 8 10 -8 6 -8 -2 -2 3 10 6 10 6 3 -2 -2 -8 8 -6 10 10 3 -1 -4 -14 24 -8c4-2 4-6 0-6z" fill="currentColor" transform="translate(0 0)"/>
+  </svg>
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 lg:grid-cols-[1.1fr_.9fr] lg:py-24">
+    <div>
+      <h1 class="text-4xl font-black leading-[1.08] tracking-tight text-navy-700 sm:text-5xl lg:text-6xl">We bring your pets safely to Cambodia.</h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-navy-900">
+        <!-- EDIT: short intro -->
+        [Sample text] Skyway Paws handles the paperwork, the flights and customs clearance so you can focus on welcoming your dog or cat to their new home.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="https://wa.me/message/TNHYSZTHNWEFE1" target="_blank" rel="noopener" class="btn rounded-full bg-navy-700 px-6 py-3 font-extrabold text-white hover:bg-navy-900">Message us on WhatsApp</a>
+        <a href="#requirements" class="btn rounded-full border-2 border-navy-700 px-6 py-3 font-extrabold text-navy-700 hover:bg-white">See entry requirements</a>
+      </div>
+    </div>
+    <figure class="mx-auto w-full max-w-sm lg:max-w-md">
+      <img src="assets/poster.jpg" alt="Lego the corgi in a travel crate and then standing outside Phnom Penh cargo terminal after customs clearance" class="w-full rounded-[2rem] border-4 border-white shadow-lg" width="896" height="1200">
+    </figure>
+  </div>
+</section>
+
+<!-- Story: two columns on blue, plain text -->
+<section class="bg-sky-500">
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[.8fr_1.2fr]">
+    <h2 class="text-3xl font-black leading-tight tracking-tight text-navy-900 sm:text-4xl">Relocation, handled start to finish</h2>
+    <div class="space-y-4 text-lg leading-relaxed text-navy-900">
+      <!-- EDIT: business story -->
+      <p>[Sample text] Tell customers who you are, how long you have been moving pets, and what makes your team different. Two or three short paragraphs works well here.</p>
+      <p>[Sample text] Mention the routes you cover, the airlines you work with, and how you keep pets comfortable on the journey.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Process: real sequence, so numbering is appropriate -->
+<section class="mx-auto max-w-6xl px-5 py-20">
+  <h2 class="max-w-xl text-3xl font-black leading-tight tracking-tight text-navy-700 sm:text-4xl">How a move works</h2>
+  <ol class="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+    <li class="border-t-4 border-sky-500 pt-5">
+      <span class="text-sm font-extrabold text-navy-700">Step 1</span>
+      <h3 class="mt-1 text-xl font-extrabold">Tell us about your pet</h3>
+      <p class="mt-2 leading-relaxed">[Sample text] Share breed, age, weight and where you are flying from.</p>
+    </li>
+    <li class="border-t-4 border-sky-500 pt-5 lg:mt-8">
+      <span class="text-sm font-extrabold text-navy-700">Step 2</span>
+      <h3 class="mt-1 text-xl font-extrabold">Prepare the paperwork</h3>
+      <p class="mt-2 leading-relaxed">[Sample text] We guide you through the microchip, vaccines and health certificate.</p>
+    </li>
+    <li class="border-t-4 border-sky-500 pt-5 lg:mt-16">
+      <span class="text-sm font-extrabold text-navy-700">Step 3</span>
+      <h3 class="mt-1 text-xl font-extrabold">Book the flight</h3>
+      <p class="mt-2 leading-relaxed">[Sample text] Crate selection, airline booking and travel-day coordination.</p>
+    </li>
+    <li class="border-t-4 border-sky-500 pt-5 lg:mt-24">
+      <span class="text-sm font-extrabold text-navy-700">Step 4</span>
+      <h3 class="mt-1 text-xl font-extrabold">Clear customs in Cambodia</h3>
+      <p class="mt-2 leading-relaxed">[Sample text] We meet you at the cargo terminal and see the process through.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- Testimonial + banner -->
+<section class="bg-sky-50">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 lg:grid-cols-2">
+    <blockquote>
+      <p class="text-2xl font-extrabold leading-snug text-navy-700 sm:text-3xl">“Thank you Skyway Paws! The customs clearance was incredibly fast and smooth. Lego is safe and happy!”</p>
+      <footer class="mt-5 font-bold">-Happy parent</footer>
+    </blockquote>
+    <img src="assets/banner.jpg" alt="Skyway Paws Pet Relocation. From Anywhere to Everywhere." class="w-full rounded-3xl" loading="lazy">
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="mx-auto max-w-6xl px-5 py-20">
+  <div class="grid gap-14 lg:grid-cols-[1fr_1fr]">
+    <div>
+      <h2 class="text-3xl font-black leading-tight tracking-tight text-navy-700 sm:text-4xl">About Skyway Paws</h2>
+      <div class="mt-6 max-w-prose space-y-4 text-lg leading-relaxed">
+        <!-- EDIT: replace generic copy -->
+        <p>Skyway Paws is a pet relocation service that helps families bring their dogs and cats to Cambodia. We take
+          care of documentation, airline coordination and customs clearance, so the journey is as calm as possible for
+          your pet.</p>
+        <p>We work with veterinarians, airlines and the relevant authorities to keep every step compliant, and we keep
+          you updated from the first message to the moment your pet is home.</p>
+      </div>
+      <dl class="mt-8 divide-y divide-sky-100 border-y border-sky-100">
+        <div class="flex justify-between gap-6 py-3">
+          <dt class="font-bold">Destination</dt>
+          <dd>Phnom Penh and Siem Reap airports</dd>
+        </div>
+        <div class="flex justify-between gap-6 py-3">
+          <dt class="font-bold">Pets we move</dt>
+          <dd>Dogs and cats</dd>
+        </div>
+        <div class="flex justify-between gap-6 py-3">
+          <dt class="font-bold">Departing from</dt>
+          <dd>Anywhere in the world</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div id="contact" class="rounded-3xl bg-navy-700 p-8 text-white sm:p-10">
+      <h3 class="text-2xl font-extrabold">Get in touch</h3>
+      <p class="mt-2 text-sky-100">Message us on your favourite app, call, or send an email.</p>
+      <ul class="mt-6 divide-y divide-white/15">
+
+        <li>
+          <a href="tel:+85511609110" class="flex items-center gap-4 py-4 hover:text-sky-300">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z" />
+            </svg>
+            <span class="flex-1"><span class="block font-extrabold">Call</span><span class="text-sky-100">+855 11 609
+                110</span></span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://wa.me/message/TNHYSZTHNWEFE1" target="_blank" rel="noopener"
+            class="flex items-center gap-4 py-4 hover:text-sky-300">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21l1.6-5A8.5 8.5 0 1 1 8 19.4z" />
+              <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.2-1.8-1-.8.7a4 4 0 01-1.8-1.8l.7-.8-1-1.8z" />
+            </svg>
+            <span class="flex-1"><span class="block font-extrabold">WhatsApp</span><span class="text-sky-100">Send us a
+                message</span></span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://line.me/ti/p/k_mM6rtBwD" target="_blank" rel="noopener"
+            class="flex items-center gap-4 py-4 hover:text-sky-300">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M12 3C6.8 3 3 6.2 3 10c0 3.4 3 6.2 7 6.9l-.3 2.6 3.8-2.7C17.8 16.2 21 13.3 21 10c0-3.8-3.8-7-9-7z" />
+            </svg>
+            <span class="flex-1"><span class="block font-extrabold">LINE</span><span class="text-sky-100">Add us on
+                LINE</span></span>
+          </a>
+        </li>
+
+        <li>
+          <a href="mailto:skywaypaws@gmail.com" class="flex items-center gap-4 py-4 hover:text-sky-300">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+            <span class="flex-1"><span class="block font-extrabold">Email</span><span
+                class="text-sky-100">skywaypaws@gmail.com</span></span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.facebook.com/share/1JP1rKCSti/?mibextid=wwXIfr" target="_blank" rel="noopener"
+            class="flex items-center gap-4 py-4 hover:text-sky-300">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+            <span class="flex-1"><span class="block font-extrabold">Facebook</span><span class="text-sky-100">Follow our
+                page</span></span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.instagram.com/skywaypaws?knvt=MTMxZTliNHc1Ynlteg%3D%3D&amp;utm_source=qr" target="_blank"
+            rel="noopener" class="flex items-center gap-4 py-4 hover:text-sky-300">
+            <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r=".6" fill="currentColor" />
+            </svg>
+            <span class="flex-1"><span class="block font-extrabold">Instagram</span><span
+                class="text-sky-100">@skywaypaws</span></span>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REQUIREMENTS ============ -->
+<section id="requirements" class="bg-sky-50">
+  <div class="mx-auto max-w-6xl px-5 py-20">
+    <h2 class="max-w-2xl text-3xl font-black leading-tight tracking-tight text-navy-700 sm:text-4xl">Pet entry requirements for Cambodia</h2>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed">These rules apply to pet dogs and cats, including assistance and service animals, travelling with their owner. All steps must be completed in the country your pet departs from.</p>
+
+    <!-- Quick facts: one band with dividers -->
+    <dl class="mt-10 grid divide-sky-300 overflow-hidden rounded-3xl bg-white sm:grid-cols-2 sm:divide-x lg:grid-cols-4">
+      <div class="border-b border-sky-100 p-6 lg:border-b-0"><dt class="font-bold">Quarantine</dt><dd class="mt-1 text-2xl font-black text-navy-700">None, if all rules are met</dd></div>
+      <div class="border-b border-sky-100 p-6 lg:border-b-0"><dt class="font-bold">Rabies vaccine</dt><dd class="mt-1 text-2xl font-black text-navy-700">At least 30 days before entry</dd></div>
+      <div class="border-b border-sky-100 p-6 sm:border-b-0"><dt class="font-bold">Microchip</dt><dd class="mt-1 text-2xl font-black text-navy-700">ISO 15-digit</dd></div>
+      <div class="p-6"><dt class="font-bold">Import permit</dt><dd class="mt-1 text-2xl font-black text-navy-700">Not needed with owner</dd></div>
+    </dl>
+
+    <div class="mt-14 grid gap-10 lg:grid-cols-[240px_1fr]">
+      <aside class="hidden lg:block">
+        <div class="sticky top-28">
+          <p class="font-extrabold text-navy-700">Complete in this order</p>
+          <ol class="mt-4 space-y-3 border-l-2 border-sky-300 pl-4 font-bold">
+            <li><a class="hover:text-navy-700" href="#s1">Microchip</a></li>
+            <li><a class="hover:text-navy-700" href="#s2">Vaccinations</a></li>
+            <li><a class="hover:text-navy-700" href="#s3">Rabies titer test</a></li>
+            <li><a class="hover:text-navy-700" href="#s4">Parasite treatments</a></li>
+            <li><a class="hover:text-navy-700" href="#s5">Health certificate</a></li>
+            <li><a class="hover:text-navy-700" href="#s6">Import permit</a></li>
+          </ol>
+        </div>
+      </aside>
+
+      <div class="space-y-3" id="steps">
+        <details id="s1" name="steps" open class="group rounded-2xl bg-white">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-lg font-extrabold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700 rounded-2xl">
+            <span><span class="mr-3 text-navy-700">1</span>Pet microchip</span>
+            <svg class="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="space-y-3 px-5 pb-6 leading-relaxed">
+            <p>Every dog and cat must be identified with a microchip. The most accepted type is a 15-digit chip that meets ISO standard 11784 or Annex A to ISO 11785.</p>
+            <p>The microchip number must appear on all documents. A trained professional such as your veterinarian should implant it, and you should receive instructions to register it in the manufacturer’s or your government’s database. Consider bringing your own scanner so inspectors can read the chip.</p>
+          </div>
+        </details>
+
+        <details id="s2" name="steps" class="group rounded-2xl bg-white">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-lg font-extrabold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700 rounded-2xl">
+            <span><span class="mr-3 text-navy-700">2</span>Vaccinations</span>
+            <svg class="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="space-y-3 px-5 pb-6 leading-relaxed">
+            <p>Pets over three months old need a rabies vaccination at least 30 days before arriving in Cambodia. Multi-year rabies vaccines are only accepted if given within 12 months of import.</p>
+            <p>Proof can be a signed and stamped rabies certificate, a government-issued vaccination booklet, or an EU Pet Passport. Titer results or vet exemption letters do not replace proof of vaccination.</p>
+            <p>Dogs should also be vaccinated against distemper, hepatitis, parvovirus and leptospirosis. Cats should be vaccinated against feline viral rhinotracheitis, calicivirus and panleukopenia. These must be given more than 21 days before import.</p>
+          </div>
+        </details>
+
+        <details id="s3" name="steps" class="group rounded-2xl bg-white">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-lg font-extrabold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700 rounded-2xl">
+            <span><span class="mr-3 text-navy-700">3</span>Rabies titer test</span>
+            <svg class="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="space-y-3 px-5 pb-6 leading-relaxed">
+            <p>This blood test measures rabies antibodies and is taken more than 30 days after the rabies vaccine. It is not required to enter Cambodia from any country.</p>
+            <p>Pets coming from high-risk rabies countries should still travel with one. Cambodia is classed as high-risk, so you may need a titer test to bring your pet back to your home country.</p>
+          </div>
+        </details>
+
+        <details id="s4" name="steps" class="group rounded-2xl bg-white">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-lg font-extrabold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700 rounded-2xl">
+            <span><span class="mr-3 text-navy-700">4</span>Parasite treatments</span>
+            <svg class="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="space-y-3 px-5 pb-6 leading-relaxed">
+            <p>Treatment for internal and external parasites is optional, but recommended within 30 days of import using products approved in your home country. Your vet can record it on the health certificate or issue a separate treatment record.</p>
+          </div>
+        </details>
+
+        <details id="s5" name="steps" class="group rounded-2xl bg-white">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-lg font-extrabold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700 rounded-2xl">
+            <span><span class="mr-3 text-navy-700">5</span>Health certificate</span>
+            <svg class="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="space-y-3 px-5 pb-6 leading-relaxed">
+            <p>You need an original health certificate issued in the departure country by a licensed, government-approved veterinarian shortly before travel. It must clearly identify your pet and include:</p>
+            <ul class="list-disc space-y-1 pl-6">
+              <li>Owner’s information</li>
+              <li>Origin and destination details</li>
+              <li>Details of your pet</li>
+              <li>Vaccinations and treatments</li>
+              <li>Veterinary statements on signs of contagious disease at the time of export</li>
+            </ul>
+            <p>The vet must also certify that your pet is healthy enough to travel. Most countries, including Cambodia, require the certificate to be endorsed by the government agency that handles animal imports and exports in the departure country.</p>
+          </div>
+        </details>
+
+        <details id="s6" name="steps" class="group rounded-2xl bg-white">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-lg font-extrabold focus:outline-none focus-visible:ring-2 focus-visible:ring-navy-700 rounded-2xl">
+            <span><span class="mr-3 text-navy-700">6</span>Import permit</span>
+            <svg class="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="space-y-3 px-5 pb-6 leading-relaxed">
+            <p>No import permit is needed for pets arriving with their owner. Permits are required for commercial imports, and may apply if your pet is shipped unaccompanied as air cargo. Contact us to confirm what applies to your move.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- Arrival + other animals: two unequal columns, no card styling -->
+    <div class="mt-16 grid gap-12 border-t border-sky-300 pt-12 md:grid-cols-[1.2fr_1fr]">
+      <div>
+        <h3 class="text-2xl font-extrabold text-navy-700">Arriving by air</h3>
+        <ul class="mt-4 max-w-prose list-disc space-y-3 pl-6 text-lg leading-relaxed">
+          <li>Pets must enter through Phnom Penh or Siem Reap international airports, as cabin pets, checked baggage or air cargo, depending on the airline’s policy.</li>
+          <li>Your pet needs an IATA-compliant carrier or crate.</li>
+          <li>The owner should be present at customs clearance, and veterinary officials should be told in advance so they can check your pet and its documents after landing.</li>
+          <li>Pets must show no signs of contagious disease. Further veterinary testing is paid by the importer.</li>
+          <li>Cambodia does not publish a list of banned breeds. Wolf hybrids, and Savannah and Bengal cats unless five generations from the wild ancestor, cannot be imported under these rules.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-2xl font-extrabold text-navy-700">Other animals</h3>
+        <p class="mt-4 text-lg leading-relaxed">Birds, reptiles, amphibians, fish, rabbits and rodents do not need rabies vaccination, but need an import permit and health certificate. Some species are also protected under CITES and need extra permits.</p>
+        <p class="mt-6 rounded-2xl bg-white p-5 leading-relaxed"><strong>Not compliant?</strong> Pets that do not meet the rules may be quarantined, sent back, or euthanized, at the importer’s cost. Message us before you book anything and we will check your plan.</p>
+      </div>
+    </div>
+
+    <p class="mt-10 text-sm">Information summarised from <a class="font-bold underline hover:text-navy-700" href="https://www.pettravel.com/information/pet-passports/cambodia-pet-import-requirements/" target="_blank" rel="noopener">PetTravel.com’s Cambodia pet import requirements</a>. Rules can change, so always confirm before you travel.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-navy-900 text-white">
+  <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex items-center gap-4">
+      <img src="assets/logo.jpg" alt="Skyway Paws Pet Relocation" class="h-16 w-16 rounded-2xl object-cover">
+      <p class="max-w-xs font-bold">From anywhere to Cambodia, we can make it easier.</p>
+    </div>
+    <div class="text-sm text-sky-100">
+      <a href="tel:+85511609110" class="font-bold text-white hover:text-sky-300">+855 11 609 110</a>
+      <p class="mt-1">© <span id="year">2026</span> Skyway Paws Pet Relocation</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileNav');
+  btn.addEventListener('click', () => {
+    const open = menu.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+
+  // Highlight current section in the nav
+  const links = [...document.querySelectorAll('nav a.navlink')];
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  ['home', 'about', 'requirements'].forEach(id => io.observe(document.getElementById(id)));
+
+  // Open the matching step when a sidebar link is clicked
+  document.querySelectorAll('aside a[href^="#s"]').forEach(a => a.addEventListener('click', () => {
+    const d = document.querySelector(a.getAttribute('href')); if (d) d.open = true;
+  }));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
